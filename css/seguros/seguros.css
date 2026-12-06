@@ -1,0 +1,122 @@
+.seguros-bg {
+  background: var(--cor-11);
+}
+
+.seguros {
+  padding-top: 60px;
+  padding-bottom: 60px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+#seguros .seguros {
+  padding-top: 0px;
+}
+
+.seguros h2 {
+  grid-column: 1/-1;
+}
+
+.seguros-item {
+  background-color: var(--cor-12);
+  padding: 32px 32px 32px 60px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  border-radius: 4px;
+}
+
+.seguros-item h3 {
+  margin-bottom: 40px;
+}
+
+.seguros-item span {
+  grid-column: 2;
+  display: block;
+  text-align: right;
+}
+
+.seguros-item ul {
+  grid-column: 1/-1;
+  margin-bottom: 32px;
+}
+
+.seguros-item li {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.seguros-item li + li {
+  margin-top: 20px;
+}
+
+.seguros-item li::before {
+  content: "";
+  display: inline-block;
+  width: 13px;
+  height: 9px;
+  background-image: url("../../img/icones/lista.svg");
+  position: absolute;
+  left: -21px;
+}
+
+.seguros-item a {
+  grid-column: 1/-1;
+}
+
+@media (max-width: 800px) {
+  .seguros {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  #seguros .seguros > * {
+    min-width: 0;
+  }
+  #seguros .seguros-item {
+    padding: 24px 20px;
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  #seguros .seguros-item h3 {
+    margin-bottom: 12px;
+  }
+  #seguros .seguros-item span {
+    grid-column: 1;
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  #seguros .seguros-item li {
+    justify-content: center;
+  }
+  #seguros .seguros-item li::before {
+    position: static;
+    margin-right: 8px;
+  }
+  #seguros .seguros-item a {
+    place-self: center;
+    max-width: 100%;
+  }
+  #seguros .vantagens {
+    text-align: center;
+  }
+  #seguros .vantagens ul {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+  #seguros .vantagens img {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  #seguros .perguntas h2,
+  #seguros .perguntas dt,
+  #seguros .perguntas dd {
+    text-align: center;
+  }
+  #seguros .perguntas dd {
+    padding-left: 0;
+  }
+}
